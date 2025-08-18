@@ -43,10 +43,13 @@ O Cadastro Geral reúne todas as informações essenciais utilizadas em diversas
 Esta seção contempla o registro de dados fundamentais relacionados aos projetos. Inclui a definição das fases e dos tipos de projeto, que servem como base para o gerenciamento e acompanhamento das iniciativas.
 
 ##### 2.0.3.2.1 Fase
-##### 2.0.3.2.1 Tipo Projeto
+##### 2.0.3.2.2 Tipo Projeto
 
 #### 2.0.3.3 Cadastro – Apontamentos
 Nesta parte, são registrados os dados necessários para o controle de apontamentos. Estão incluídos os cadastros de tipos de apontamento e os locais de atendimento, elementos essenciais para o correto monitoramento das atividades.
+
+##### 2.0.3.3.1 Tipos Apontamentos
+##### 2.0.3.3.2 Local de Atendimento
 
 ### 2.0.4 Módulo - Configurações 
 
