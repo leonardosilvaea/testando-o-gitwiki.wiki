@@ -6,7 +6,7 @@ Este manual tem como principal objetivo orientar o usuário no modo de utilizaç
 ###  1.1 Funcionalidades Principais:
 * Cadastro e Gerenciamento de Projetos;
 * Registro e Acompanhamento de Atividades;
-* Apontamentos de Horas;
+* Apontamento de Horas;
 * Controle de Usuários e Permissões;
 * Relatórios de produtividade;
 
