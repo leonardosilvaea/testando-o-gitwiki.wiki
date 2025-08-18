@@ -16,7 +16,7 @@ Este manual tem como principal objetivo orientar o usuário no modo de utilizaç
 Na tela de login, conecte-se com a sua conta e clique no botão entrar.
 ![alt](url) 
 
-### 2.0.1 Tela de Início
+### 2.0.2 Tela de Início
 Na tela de início, existe uma barra lateral que dá acesso aos Módulos do site:
 ![alt](url) 
 
